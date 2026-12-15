@@ -1,0 +1,6 @@
+{
+  "name": "Plume — Procedural SVG Portrait Studio",
+  "description": "Client-side procedural pen-and-ink SVG portrait engine and non-photorealistic rendering research laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

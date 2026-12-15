@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  /* Custom precision range slider */
+  input[type="range"].studio-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 4px;
+    border-radius: 2px;
+    background: #E2E2DF;
+    outline: none;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background: #111111;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+    cursor: pointer;
+    transition: transform 0.14s ease, background-color 0.14s ease;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+    background: #2563EB;
+  }
+
+  input[type="range"].studio-slider:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+
+  input[type="range"].studio-slider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background: #111111;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,55 @@
+import type { PortraitSample } from './types';
+
+export const PORTRAIT_SAMPLES: PortraitSample[] = [
+  {
+    id: 'male-studio',
+    name: 'Classic',
+    subtitle: 'Three-quarter lighting · Short textured hair',
+    src: '/samples/portrait-male.jpg',
+    defaultLandmarks: {
+      headCenter: { x: 0.53, y: 0.34 },
+      headRx: 0.21,
+      headRy: 0.23,
+      leftEye: { x: 0.48, y: 0.315 },
+      rightEye: { x: 0.655, y: 0.305 },
+      noseTip: { x: 0.585, y: 0.405 },
+      mouthCenter: { x: 0.575, y: 0.462 },
+      mouthWidth: 0.17,
+      chin: { x: 0.56, y: 0.545 },
+    },
+  },
+  {
+    id: 'female-waves',
+    name: 'Rembrandt',
+    subtitle: 'Soft side lighting · Flowing dark waves',
+    src: '/samples/portrait-female.jpg',
+    defaultLandmarks: {
+      headCenter: { x: 0.50, y: 0.325 },
+      headRx: 0.19,
+      headRy: 0.21,
+      leftEye: { x: 0.415, y: 0.295 },
+      rightEye: { x: 0.585, y: 0.295 },
+      noseTip: { x: 0.505, y: 0.375 },
+      mouthCenter: { x: 0.505, y: 0.435 },
+      mouthWidth: 0.15,
+      chin: { x: 0.50, y: 0.505 },
+    },
+  },
+  {
+    id: 'bearded-glasses',
+    name: 'Character',
+    subtitle: 'Beard texture · Round frames',
+    src: '/samples/portrait-bearded.jpg',
+    defaultLandmarks: {
+      headCenter: { x: 0.54, y: 0.355 },
+      headRx: 0.22,
+      headRy: 0.245,
+      leftEye: { x: 0.46, y: 0.325 },
+      rightEye: { x: 0.645, y: 0.325 },
+      noseTip: { x: 0.565, y: 0.415 },
+      mouthCenter: { x: 0.555, y: 0.485 },
+      mouthWidth: 0.18,
+      chin: { x: 0.545, y: 0.585 },
+    },
+  },
+];
